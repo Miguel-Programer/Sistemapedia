@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sistemapedia</title>
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <strong>◈ Sistemapedia</strong>
+        <button id="theme" aria-label="Cambiar tema">☾ Modo oscuro</button>
+    </header>
+
+    <main>
+        <!-- Presentación del diccionario -->
+        <section class="hero">
+            <div class="eyebrow">DICCIONARIO DIGITAL · INGENIERÍA DE SISTEMAS</div>
+            <h1>El lenguaje de la tecnología.</h1>
+            <p>100 palabras para entender el mundo de la tecnología.</p>
+            <p>Explora, descubre y aprende a tu ritmo.</p>
+        </section>
+
+        <!-- Buscador y filtros -->
+        <div class="tools">
+            <input id="search" type="search" placeholder="Buscar una palabra…" aria-label="Buscar palabra">
+            <select id="category" aria-label="Categoría">
+                <option value="">Todas las categorías</option>
+            </select>
+            <button id="random">↝ Palabra aleatoria</button>
+        </div>
+
+        <!-- Índice alfabético y resultados -->
+        <nav class="letters" id="letters" aria-label="Índice alfabético"></nav>
+        <p class="count" id="count" aria-live="polite"></p>
+        <section class="grid" id="grid"></section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>Sistemapedia · Diccionario académico de Ingeniería de Sistemas</footer>
+
+    <!-- Funcionalidades JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
